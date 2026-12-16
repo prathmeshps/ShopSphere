@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ShopSphere — Full-Stack Amazon-Inspired E-Commerce Platform
 
 A production-grade, functional, responsive e-commerce platform inspired by the shopping experience and architecture of Amazon, built with an original brand identity (**ShopSphere**).
@@ -341,3 +342,6 @@ npm run build
 - **Stateless Sessions**: Authentication is stateless using standard Bearer JWT tokens.
 - **Production Database**: For a live production deployment, replace the local development H2 database with **PostgreSQL** or **MySQL** by updating the JDBC driver and connection URL in `application.yml`.
 - **JWT Secret**: In a production environment, provide the JWT secret key using an environment variable (`SHOPSPHERE_JWT_SECRET`) rather than application properties defaults.
+=======
+# ShopSphere
+>>>>>>> 1ff7cb014386f6197d3ef331dbc9c27f6e7e1446
